@@ -3,6 +3,9 @@
 欢迎来到 **Chemical-World** Wiki！这是一个基于 C++20 + FTXUI 构建的终端工业沙盒游戏，灵感来自 GT:New Horizons 的电力网络与机器链。  
 **本游戏的设计哲学与许多Hardcore Industrial游戏有相似之处，但请不要混为一谈**
 
+> CodeJ提醒您
+> 本Wiki相较于目前的版本有所落后
+
 ---
 
 ## 📚 文档索引
