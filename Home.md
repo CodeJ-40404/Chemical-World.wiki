@@ -8,7 +8,7 @@
 
 ### 入门
 - [Gameplay Basics](https://github.com/CodeJ-40404/Chemical-World/wiki/Gameplay-Basics) — 新手玩法、出生位置、地图结构
-- [Controls](Controls.md) — 完整按键列表与 FTXUI 操作技巧
+- [Controls](https://github.com/CodeJ-40404/Chemical-World/wiki/Controls) — 完整按键列表与 FTXUI 操作技巧
 
 ### 系统
 - [Power System](Power-System.md) — 电力网络、EU pool、发电机、电线连通
