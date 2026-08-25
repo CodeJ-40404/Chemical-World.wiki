@@ -7,7 +7,7 @@
 ## 📚 文档索引
 
 ### 入门
-- [Gameplay Basics](Gameplay-Basics.md) — 新手玩法、出生位置、地图结构
+- [Gameplay Basics](https://github.com/CodeJ-40404/Chemical-World/wiki/Gameplay-Basics) — 新手玩法、出生位置、地图结构
 - [Controls](Controls.md) — 完整按键列表与 FTXUI 操作技巧
 
 ### 系统
