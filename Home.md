@@ -11,7 +11,7 @@
 - [Controls](https://github.com/CodeJ-40404/Chemical-World/wiki/Controls) — 完整按键列表与 FTXUI 操作技巧
 
 ### 系统
-- [Power System](Power-System.md) — 电力网络、EU pool、发电机、电线连通
+- [Power System](https://github.com/CodeJ-40404/Chemical-World/wiki/Power-System) — 电力网络、EU pool、发电机、电线连通
 - [Machines](https://github.com/CodeJ-40404/Chemical-World/wiki/Machines) — 土高炉、车床、火力发电机详解
 - [Build Mode](https://github.com/CodeJ-40404/Chemical-World/wiki/Build-Mode) — B 键建造模式、7×7 放大网格、蓝图解锁
 - [Trading Market](Trading-Market.md) — SELL/BUY 双标签、定价规则、蓝图
