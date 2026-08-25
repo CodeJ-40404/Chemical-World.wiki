@@ -41,5 +41,5 @@
 - **平台**：Windows（控制台 ANSI）
 - **存档**：v3 二进制文本混合格式
 
-详见 [README](../README.md)。
+详见 [README](https://github.com/CodeJ-40404/Chemical-World?tab=readme-ov-file)。
 
